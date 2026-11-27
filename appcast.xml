@@ -6,5 +6,23 @@
     <description>Updates for JUJU Timeline Tamer (direct download, beta).</description>
     <language>en</language>
     <!-- ITEMS -->
+    <item>
+      <title>Version 0.1.0 (1)</title>
+      <pubDate>Fri, 27 Nov 2026 18:59:38 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>First version for testers</h3>
+<ul>
+<li>Drop in an exported offline with no EDL: the event list fills from the file&#x27;s own metadata.</li>
+<li>Every named source is found and checked against what the master says about it.</li>
+<li>A shot with several candidates shows them all at once beside the master.</li>
+<li>Outputs: Premiere XML, event list, session report (PDF), shots wanted.</li>
+<li>Proved on one master so far. The Premiere XML import is still to be tested: say what comes in wrong.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-Timeline-Tamer/releases/download/v0.1.0-1/JUJU-Timeline-Tamer-0.1.0-1.zip" type="application/octet-stream" sparkle:edSignature="i88PNLI6lXiIzLbZCVknIMTRtmrP0gAsLTx6RD8d66XV0/SBTMBJcIBjnArUMI9+wOh7y0OgJ+NC6FgfeqBBDg==" length="4570373"/>
+    </item>
   </channel>
 </rss>
